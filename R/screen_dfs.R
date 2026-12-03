@@ -145,7 +145,6 @@ screen_dfs <- function(
       check_meta_dupe_label(meta, vb, soe),
       check_meta_fil_grp(meta, vb, soe),
       check_meta_fil_grp_dupe(meta, vb, soe),
-      check_meta_fil_grp_is_fil(meta, vb, soe),
       check_meta_fil_grp_match(data, meta, vb, soe),
       check_meta_fil_grp_stripped(data, meta, vb, soe),
       check_meta_label(meta, vb, soe),
@@ -366,6 +365,7 @@ screen_dfs <- function(
     check_api_char_col_name(data, vb, soe),
     check_api_char_col_label(meta, vb, soe),
     check_api_char_loc_code(data, vb, soe),
+    check_api_filter_group_is_row(meta, vb, soe),
     check_api_char_filter_items(data, meta, vb, soe)
   )
 
