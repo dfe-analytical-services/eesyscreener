@@ -107,7 +107,6 @@ screen_dfs <- function(
       check_col_names_spaces(data, vb, soe),
       check_col_snake_case(data, vb, soe),
       check_col_var_start(data, vb, soe),
-      check_col_ind_smushed(meta, vb, soe),
       check_col_var_characteristic(meta, vb, soe)
     ),
     "Check columns",
@@ -341,6 +340,7 @@ screen_dfs <- function(
     res <- run_and_log_check(
       all_results,
       rbind(
+        check_harmonised_smushed(meta, vb, soe),
         check_harmonised_variables(meta, vb, soe),
         check_harmonised_eth_vals(data, vb, soe),
         check_harmonised_eth_char_grp(data, vb, soe),
