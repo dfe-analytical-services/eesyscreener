@@ -14,7 +14,10 @@ on:
   # as a situation that should be safe (because we aren't actually running the untrusted
   # code, we are just treating it as passive data).
   # https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
-  pull_request_target:
+  # Edit: since moving to Enterprise, I think our organisation level settings disallow
+  # this now and we potentially have no direct control over allowing `pull_request_target`.
+  # Switched back to pull_request
+  pull_request:
 
 name: format-suggest.yaml
 
