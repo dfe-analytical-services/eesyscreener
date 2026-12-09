@@ -10,7 +10,7 @@
 #'
 #' @inherit check_filename_spaces return
 #'
-#' @family check_col
+#' @family check_harmonised
 #'
 #' @examples
 #' check_harmonised_smushed(example_meta)

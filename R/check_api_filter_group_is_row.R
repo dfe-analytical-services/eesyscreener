@@ -6,7 +6,7 @@
 #'
 #' @inherit check_filename_spaces return
 #'
-#' @family check_meta
+#' @family check_api
 #'
 #' @examples
 #' check_api_filter_group_is_row(example_meta)
