@@ -30,9 +30,10 @@ check_harmonised_smushed(example_meta)
 check_harmonised_smushed(example_meta, verbose = TRUE)
 }
 \seealso{
-Other check_col:
-\code{\link[=check_col_snake_case]{check_col_snake_case()}},
-\code{\link[=check_col_var_characteristic]{check_col_var_characteristic()}},
-\code{\link[=check_col_var_start]{check_col_var_start()}}
+Other check_harmonised:
+\code{\link[=check_harmonised_eth_char_grp]{check_harmonised_eth_char_grp()}},
+\code{\link[=check_harmonised_eth_char_vals]{check_harmonised_eth_char_vals()}},
+\code{\link[=check_harmonised_eth_vals]{check_harmonised_eth_vals()}},
+\code{\link[=check_harmonised_variables]{check_harmonised_variables()}}
 }
-\concept{check_col}
+\concept{check_harmonised}

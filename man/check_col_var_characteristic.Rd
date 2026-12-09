@@ -30,7 +30,6 @@ check_col_var_characteristic(example_meta, verbose = TRUE)
 \seealso{
 Other check_col:
 \code{\link[=check_col_snake_case]{check_col_snake_case()}},
-\code{\link[=check_col_var_start]{check_col_var_start()}},
-\code{\link[=check_harmonised_smushed]{check_harmonised_smushed()}}
+\code{\link[=check_col_var_start]{check_col_var_start()}}
 }
 \concept{check_col}

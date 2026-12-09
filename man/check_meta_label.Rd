@@ -28,7 +28,6 @@ check_meta_label(example_meta, verbose = TRUE)
 }
 \seealso{
 Other check_meta:
-\code{\link[=check_api_filter_group_is_row]{check_api_filter_group_is_row()}},
 \code{\link[=check_meta_col_name_dupe]{check_meta_col_name_dupe()}},
 \code{\link[=check_meta_dupe_label]{check_meta_dupe_label()}},
 \code{\link[=check_meta_fil_grp]{check_meta_fil_grp()}},
