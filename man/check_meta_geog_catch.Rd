@@ -38,7 +38,6 @@ Other check_meta:
 \code{\link[=check_meta_dupe_label]{check_meta_dupe_label()}},
 \code{\link[=check_meta_fil_grp]{check_meta_fil_grp()}},
 \code{\link[=check_meta_fil_grp_dupe]{check_meta_fil_grp_dupe()}},
-\code{\link[=check_meta_fil_grp_is_fil]{check_meta_fil_grp_is_fil()}},
 \code{\link[=check_meta_fil_grp_match]{check_meta_fil_grp_match()}},
 \code{\link[=check_meta_fil_grp_stripped]{check_meta_fil_grp_stripped()}},
 \code{\link[=check_meta_filter_hint]{check_meta_filter_hint()}},

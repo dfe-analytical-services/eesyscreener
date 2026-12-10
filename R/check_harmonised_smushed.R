@@ -10,13 +10,13 @@
 #'
 #' @inherit check_filename_spaces return
 #'
-#' @family check_col
+#' @family check_harmonised
 #'
 #' @examples
-#' check_col_ind_smushed(example_meta)
-#' check_col_ind_smushed(example_meta, verbose = TRUE)
+#' check_harmonised_smushed(example_meta)
+#' check_harmonised_smushed(example_meta, verbose = TRUE)
 #' @export
-check_col_ind_smushed <- function(
+check_harmonised_smushed <- function(
   meta,
   verbose = FALSE,
   stop_on_error = FALSE
@@ -67,7 +67,7 @@ check_col_ind_smushed <- function(
   } else {
     test_output(
       check_name,
-      "FAIL",
+      "WARNING",
       cli::pluralize(
         "The following {cli::qty(length(smushed_indicators))}indicator{?s} ",
         "{?appears/appear} to not conform to tidy data principles: '",

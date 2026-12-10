@@ -32,6 +32,7 @@ check_api_char_filter_items(example_data, example_meta)
 Other check_api:
 \code{\link[=check_api_char_col_label]{check_api_char_col_label()}},
 \code{\link[=check_api_char_col_name]{check_api_char_col_name()}},
-\code{\link[=check_api_char_loc_code]{check_api_char_loc_code()}}
+\code{\link[=check_api_char_loc_code]{check_api_char_loc_code()}},
+\code{\link[=check_api_filter_group_is_row]{check_api_filter_group_is_row()}}
 }
 \concept{check_api}

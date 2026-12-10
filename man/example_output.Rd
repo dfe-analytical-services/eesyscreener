@@ -12,6 +12,7 @@ the package, and 5 columns:
 \item{result}{Check result: PASS / FAIL / WARNING}
 \item{message}{Check info message}
 \item{guidance_url}{URL to any guidance associated with the check}
+\item{duration}{Duration of the individual check}
 \item{stage}{Stage group the listed check belongs to}
 }
 }

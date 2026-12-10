@@ -32,6 +32,7 @@ check_harmonised_variables(example_meta, verbose = TRUE)
 Other check_harmonised:
 \code{\link[=check_harmonised_eth_char_grp]{check_harmonised_eth_char_grp()}},
 \code{\link[=check_harmonised_eth_char_vals]{check_harmonised_eth_char_vals()}},
-\code{\link[=check_harmonised_eth_vals]{check_harmonised_eth_vals()}}
+\code{\link[=check_harmonised_eth_vals]{check_harmonised_eth_vals()}},
+\code{\link[=check_harmonised_smushed]{check_harmonised_smushed()}}
 }
 \concept{check_harmonised}
