@@ -14,7 +14,8 @@
 #' \describe{
 #'   \item{function_name}{Name of the check or precheck function}
 #'   \item{title}{Title from the function's documentation}
-#'   \item{stage}{Stage the function belongs to, as used in [screen_dfs()]}
+#'   \item{stage}{Stage the function belongs to, as shown in the screening
+#'   results}
 #' }
 #' Returned invisibly when `print = TRUE`.
 #'
@@ -51,9 +52,10 @@ get_checks_in_order <- function() {
   )
 }
 
-# Walks the AST of screen_filenames() to collect check_filename_* calls in the
-# order they appear. Uses a recursive helper with <<- to accumulate results
-# across nested expressions without passing state through return values.
+# Walks the abstract syntax tree (AST) of screen_filenames() to collect
+# check_filename_* calls in the order they appear. Uses a recursive helper with
+# <<- to accumulate results across nested expressions without passing state
+# through return values.
 extract_filename_checks <- function() {
   fn_body <- body(screen_filenames)
   seen <- character(0)
@@ -83,7 +85,7 @@ extract_filename_checks <- function() {
 
   data.frame(
     function_name = seen,
-    stage = "Check filenames",
+    stage = "filename",
     stringsAsFactors = FALSE
   )
 }

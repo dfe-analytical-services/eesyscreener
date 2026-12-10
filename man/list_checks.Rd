@@ -16,7 +16,8 @@ A data frame with columns:
 \describe{
 \item{function_name}{Name of the check or precheck function}
 \item{title}{Title from the function's documentation}
-\item{stage}{Stage the function belongs to, as used in \code{\link[=screen_dfs]{screen_dfs()}}}
+\item{stage}{Stage the function belongs to, as shown in the screening
+results}
 }
 Returned invisibly when \code{print = TRUE}.
 }
