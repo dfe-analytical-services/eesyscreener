@@ -94,72 +94,72 @@ screen_dfs(example_data, example_meta)
 #> 7          col_names_spaces   PASS
 #> 8            col_snake_case   PASS
 #> 9             col_var_start   PASS
-#> 10          col_ind_smushed   PASS
-#> 11   col_var_characteristic   PASS
-#> 12            meta_col_type   PASS
-#> 13             meta_ob_unit   PASS
-#> 14            meta_col_name   PASS
-#> 15          meta_dupe_label   PASS
-#> 16             meta_fil_grp   PASS
-#> 17        meta_fil_grp_dupe   PASS
-#> 18      meta_fil_grp_is_fil   PASS
-#> 19       meta_fil_grp_match   PASS
-#> 20    meta_fil_grp_stripped   PASS
-#> 21               meta_label   PASS
-#> 22         meta_filter_hint   PASS
-#> 23          meta_geog_catch   PASS
-#> 24        meta_indicator_dp   PASS
-#> 25     meta_col_name_spaces   PASS
-#> 26       meta_col_name_dupe   PASS
-#> 27          meta_ind_dp_set   PASS
-#> 28       meta_ind_dp_values   PASS
-#> 29            meta_ind_unit   PASS
-#> 30 meta_ind_unit_validation   PASS
-#> 31  meta_indicator_grouping   PASS
-#> 32          time_period_num   PASS
-#> 33            time_id_valid   PASS
-#> 34              time_id_mix   PASS
-#> 35      filter_not_singular   PASS
-#> 36               geog_level   PASS
-#> 37       geog_level_present   PASS
-#> 38              time_period   PASS
-#> 39          time_period_six   PASS
-#> 40          filter_defaults   PASS
-#> 41       filter_group_level   PASS
-#> 42        filter_item_limit   PASS
-#> 43        filter_whitespace   PASS
-#> 44          filter_ob_total   PASS
-#> 45            filter_blanks   PASS
-#> 46      geog_country_combos   PASS
-#> 47       geog_region_combos   PASS
-#> 48         geog_ward_combos   PASS
-#> 49         geog_pcon_combos   PASS
-#> 50          geog_lad_combos   PASS
-#> 51          geog_lep_combos   PASS
-#> 52         geog_lsip_combos   PASS
-#> 53          geog_eda_combos   PASS
-#> 54           geog_la_combos   PASS
-#> 55     geog_level_completed   PASS
-#> 56        geog_ignored_rows   PASS
-#> 57         geog_other_dupes   PASS
-#> 58      geog_la_col_present   PASS
-#> 59  geog_region_col_present   PASS
-#> 60       geog_region_for_la   PASS
-#> 61      geog_region_for_lad   PASS
-#> 62                  geog_na   PASS
-#> 63             geog_na_code   PASS
-#> 64    geog_other_code_dupes   PASS
-#> 65  geog_overcompleted_cols   PASS
-#> 66            general_dupes   PASS
-#> 67             general_null   PASS
-#> 68        ind_invalid_entry   PASS
-#> 69     harmonised_variables   PASS
-#> 70      harmonised_eth_vals   PASS
-#> 71  harmonised_eth_char_grp   PASS
-#> 72 harmonised_eth_char_vals   PASS
-#> 73        api_char_col_name   PASS
-#> 74       api_char_col_label   PASS
-#> 75        api_char_loc_code   PASS
+#> 10   col_var_characteristic   PASS
+#> 11            meta_col_type   PASS
+#> 12             meta_ob_unit   PASS
+#> 13            meta_col_name   PASS
+#> 14          meta_dupe_label   PASS
+#> 15             meta_fil_grp   PASS
+#> 16        meta_fil_grp_dupe   PASS
+#> 17       meta_fil_grp_match   PASS
+#> 18    meta_fil_grp_stripped   PASS
+#> 19               meta_label   PASS
+#> 20         meta_filter_hint   PASS
+#> 21          meta_geog_catch   PASS
+#> 22        meta_indicator_dp   PASS
+#> 23     meta_col_name_spaces   PASS
+#> 24       meta_col_name_dupe   PASS
+#> 25          meta_ind_dp_set   PASS
+#> 26       meta_ind_dp_values   PASS
+#> 27            meta_ind_unit   PASS
+#> 28 meta_ind_unit_validation   PASS
+#> 29  meta_indicator_grouping   PASS
+#> 30          time_period_num   PASS
+#> 31            time_id_valid   PASS
+#> 32              time_id_mix   PASS
+#> 33      filter_not_singular   PASS
+#> 34               geog_level   PASS
+#> 35       geog_level_present   PASS
+#> 36              time_period   PASS
+#> 37          time_period_six   PASS
+#> 38          filter_defaults   PASS
+#> 39       filter_group_level   PASS
+#> 40        filter_item_limit   PASS
+#> 41        filter_whitespace   PASS
+#> 42          filter_ob_total   PASS
+#> 43            filter_blanks   PASS
+#> 44      geog_country_combos   PASS
+#> 45       geog_region_combos   PASS
+#> 46         geog_ward_combos   PASS
+#> 47         geog_pcon_combos   PASS
+#> 48          geog_lad_combos   PASS
+#> 49          geog_lep_combos   PASS
+#> 50         geog_lsip_combos   PASS
+#> 51          geog_eda_combos   PASS
+#> 52           geog_la_combos   PASS
+#> 53     geog_level_completed   PASS
+#> 54        geog_ignored_rows   PASS
+#> 55         geog_other_dupes   PASS
+#> 56      geog_la_col_present   PASS
+#> 57  geog_region_col_present   PASS
+#> 58       geog_region_for_la   PASS
+#> 59      geog_region_for_lad   PASS
+#> 60                  geog_na   PASS
+#> 61             geog_na_code   PASS
+#> 62    geog_other_code_dupes   PASS
+#> 63  geog_overcompleted_cols   PASS
+#> 64            general_dupes   PASS
+#> 65             general_null   PASS
+#> 66        ind_invalid_entry   PASS
+#> 67       harmonised_smushed   PASS
+#> 68     harmonised_variables   PASS
+#> 69      harmonised_eth_vals   PASS
+#> 70  harmonised_eth_char_grp   PASS
+#> 71 harmonised_eth_char_vals   PASS
+#> 72        api_char_col_name   PASS
+#> 73       api_char_col_label   PASS
+#> 74        api_char_loc_code   PASS
+#> 75  api_filter_group_is_row   PASS
 #> 76    api_char_filter_items   PASS
 #> 77       data_dict_col_name   PASS
 #> 78       data_dict_fil_item   PASS
@@ -173,90 +173,90 @@ screen_dfs(example_data, example_meta)
 #> 7                                                                                      There are no spaces in the variable names in the datafile.
 #> 8                                                                           The variable names in the data file follow the snake_case convention.
 #> 9                                                                              All variable names in the data file start with a lowercase letter.
-#> 10                                                                                         No indicators found containing typical filter entries.
-#> 11                                          Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
-#> 12                                                                                                    col_type is always 'Filter' or 'Indicator'.
-#> 13                                                                                No observational units have been included in the metadata file.
-#> 14                                                                                The col_name column is completed for every row in the metadata.
-#> 15                                                                                                                         All labels are unique.
-#> 16                                                                                             No indicators have a filter_grouping_column value.
+#> 10                                          Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
+#> 11                                                                                                    col_type is always 'Filter' or 'Indicator'.
+#> 12                                                                                No observational units have been included in the metadata file.
+#> 13                                                                                The col_name column is completed for every row in the metadata.
+#> 14                                                                                                                         All labels are unique.
+#> 15                                                                                             No indicators have a filter_grouping_column value.
+#> 16                                                                                                            There are no filter groups present.
 #> 17                                                                                                            There are no filter groups present.
 #> 18                                                                                                            There are no filter groups present.
-#> 19                                                                                                            There are no filter groups present.
-#> 20                                                                                                            There are no filter groups present.
-#> 21                                                                                   The label column is completed for every row in the metadata.
-#> 22                                                                                                        No indicators have a filter_hint value.
-#> 23                                                                                         No filters appear to be mislabelled geography columns.
-#> 24                                                                                                         No filters have an indicator_dp value.
-#> 25                                                                                                    There are no spaces in the col_name values.
-#> 26                                                                                                                All col_name values are unique.
-#> 27                                                                                       The indicator_dp column is completed for all indicators.
-#> 28                                                                The indicator_dp column only contains blanks, zero, or positive integer values.
-#> 29                                                                                                       No filters have an indicator_unit value.
-#> 30                                                                                                           The indicator_unit values are valid.
-#> 31                                                                                                   No filters have an indicator_grouping value.
-#> 32                                                                                           The time_period column only contains numeric values.
-#> 33                                                                                                      The time_identifier values are all valid.
-#> 34                                                                                           There is only one time_identifier value in the data.
-#> 35                                                                                                           All filters have two or more levels.
-#> 36                                                                                                     The geographic_level values are all valid.
-#> 37                                                                                                 There is only National level data in the file.
-#> 38                                                                    The time_period length matches the time_identifier values in the data file.
-#> 39                                                                                   The six digit time_period values refer to consecutive years.
-#> 40                                                                                     All filters and groups have a default filter item present.
-#> 41                                                                                                            There are no filter groups present.
-#> 42                                                                                    All filters and groups have less than 25000 unique entries.
-#> 43                                                                                       No filter labels contain leading or trailing whitespace.
-#> 44                                                                            There are no Total or All values in the observational unit columns.
-#> 45                                                                               There are no blank values in any filter or filter group columns.
-#> 46                                                                                        All country_code / country_name combinations are valid.
-#> 47                                                        At least one of the region_code / region_name columns is not present in this data file.
-#> 48                                                            At least one of the ward_code / ward_name columns is not present in this data file.
-#> 49                                                            At least one of the pcon_code / pcon_name columns is not present in this data file.
-#> 50                                                              At least one of the lad_code / lad_name columns is not present in this data file.
-#> 51            At least one of the local_enterprise_partnership_code / local_enterprise_partnership_name columns is not present in this data file.
-#> 52                                                            At least one of the lsip_code / lsip_name columns is not present in this data file.
-#> 53                          At least one of the english_devolved_area_code / english_devolved_area_name columns is not present in this data file.
-#> 54                                              At least one of the old_la_code / new_la_code / la_name columns is not present in this data file.
-#> 55                                                                                        All geographic level columns are completed as expected.
-#> 56                                                                                     No rows in the file will be ignored by the EES table tool.
-#> 57                                                                                   Lower-level geography data is not present in this data file.
-#> 58                                                                                      No local authority columns are present in this data file.
-#> 59                                                                                             No regional columns are present in this data file.
-#> 60                                                                                       There is no Local authority level data in the data file.
-#> 61                                                                              There is no Local authority district level data in the data file.
-#> 62                                                                                                       No applicable geographic levels to test.
-#> 63                                                                            No applicable geographic levels to check for 'Not available' codes.
-#> 64                                                                                   Lower-level geography data is not present in this data file.
-#> 65                                                                                               All geographic columns are empty where expected.
-#> 66 There are no duplicate rows in the data file. Note that School, Provider, Institution, and Planning area rows were not included in this check.
-#> 67                                                        No problematic null or legacy no-data symbols were found in the data or metadata files.
-#> 68                                                                             There are no blank values or GSS legacy symbols in any indicators.
-#> 69                                                                                                      No standardised column name issues found.
-#> 70                                                                                                                    No ethnicity columns found.
-#> 71                                                                                                          No characteristic_group column found.
-#> 72                                                                                      No characteristic_group and characteristic columns found.
-#> 73                                                              All filter / indicator names are less than or equal to the character limit of 50.
-#> 74                                                            All filter / indicator labels are less than or equal to the character limit of 100.
-#> 75                                                                        All location codes are less than or equal to the character limit of 30.
+#> 19                                                                                   The label column is completed for every row in the metadata.
+#> 20                                                                                                        No indicators have a filter_hint value.
+#> 21                                                                                         No filters appear to be mislabelled geography columns.
+#> 22                                                                                                         No filters have an indicator_dp value.
+#> 23                                                                                                    There are no spaces in the col_name values.
+#> 24                                                                                                                All col_name values are unique.
+#> 25                                                                                       The indicator_dp column is completed for all indicators.
+#> 26                                                                The indicator_dp column only contains blanks, zero, or positive integer values.
+#> 27                                                                                                       No filters have an indicator_unit value.
+#> 28                                                                                                           The indicator_unit values are valid.
+#> 29                                                                                                   No filters have an indicator_grouping value.
+#> 30                                                                                           The time_period column only contains numeric values.
+#> 31                                                                                                      The time_identifier values are all valid.
+#> 32                                                                                           There is only one time_identifier value in the data.
+#> 33                                                                                                           All filters have two or more levels.
+#> 34                                                                                                     The geographic_level values are all valid.
+#> 35                                                                                                 There is only National level data in the file.
+#> 36                                                                    The time_period length matches the time_identifier values in the data file.
+#> 37                                                                                   The six digit time_period values refer to consecutive years.
+#> 38                                                                                     All filters and groups have a default filter item present.
+#> 39                                                                                                            There are no filter groups present.
+#> 40                                                                                    All filters and groups have less than 25000 unique entries.
+#> 41                                                                                       No filter labels contain leading or trailing whitespace.
+#> 42                                                                            There are no Total or All values in the observational unit columns.
+#> 43                                                                               There are no blank values in any filter or filter group columns.
+#> 44                                                                                        All country_code / country_name combinations are valid.
+#> 45                                                        At least one of the region_code / region_name columns is not present in this data file.
+#> 46                                                            At least one of the ward_code / ward_name columns is not present in this data file.
+#> 47                                                            At least one of the pcon_code / pcon_name columns is not present in this data file.
+#> 48                                                              At least one of the lad_code / lad_name columns is not present in this data file.
+#> 49            At least one of the local_enterprise_partnership_code / local_enterprise_partnership_name columns is not present in this data file.
+#> 50                                                            At least one of the lsip_code / lsip_name columns is not present in this data file.
+#> 51                          At least one of the english_devolved_area_code / english_devolved_area_name columns is not present in this data file.
+#> 52                                              At least one of the old_la_code / new_la_code / la_name columns is not present in this data file.
+#> 53                                                                                        All geographic level columns are completed as expected.
+#> 54                                                                                     No rows in the file will be ignored by the EES table tool.
+#> 55                                                                                   Lower-level geography data is not present in this data file.
+#> 56                                                                                      No local authority columns are present in this data file.
+#> 57                                                                                             No regional columns are present in this data file.
+#> 58                                                                                       There is no Local authority level data in the data file.
+#> 59                                                                              There is no Local authority district level data in the data file.
+#> 60                                                                                                       No applicable geographic levels to test.
+#> 61                                                                            No applicable geographic levels to check for 'Not available' codes.
+#> 62                                                                                   Lower-level geography data is not present in this data file.
+#> 63                                                                                               All geographic columns are empty where expected.
+#> 64 There are no duplicate rows in the data file. Note that School, Provider, Institution, and Planning area rows were not included in this check.
+#> 65                                                        No problematic null or legacy no-data symbols were found in the data or metadata files.
+#> 66                                                                             There are no blank values or GSS legacy symbols in any indicators.
+#> 67                                                                                         No indicators found containing typical filter entries.
+#> 68                                                                                                      No standardised column name issues found.
+#> 69                                                                                                                    No ethnicity columns found.
+#> 70                                                                                                          No characteristic_group column found.
+#> 71                                                                                      No characteristic_group and characteristic columns found.
+#> 72                                                              All filter / indicator names are less than or equal to the character limit of 50.
+#> 73                                                            All filter / indicator labels are less than or equal to the character limit of 100.
+#> 74                                                                        All location codes are less than or equal to the character limit of 30.
+#> 75                                                                                                            There are no filter groups present.
 #> 76                                                        All filter items / location names are less than or equal to the character limit of 120.
 #> 77                                                                                         All col_names are consistent with the data dictionary.
 #> 78                                                                                      All filter items are consistent with the data dictionary.
 #>    guidance_url     duration               stage
 #> 1            NA           NA    Precheck columns
 #> 2            NA           NA    Precheck columns
-#> 3            NA 5.531311e-05    Precheck columns
-#> 4            NA 2.739429e-04    Precheck columns
-#> 5            NA 1.034737e-04 Precheck cross-file
-#> 6            NA 1.002741e-02 Precheck cross-file
+#> 3            NA 3.957748e-05    Precheck columns
+#> 4            NA 2.048016e-04    Precheck columns
+#> 5            NA 7.891655e-05 Precheck cross-file
+#> 6            NA 8.473158e-03 Precheck cross-file
 #> 7            NA           NA       Check columns
 #> 8            NA           NA       Check columns
 #> 9            NA           NA       Check columns
 #> 10           NA           NA       Check columns
-#> 11           NA           NA       Check columns
+#> 11           NA           NA       Precheck meta
 #> 12           NA           NA       Precheck meta
 #> 13           NA           NA       Precheck meta
-#> 14           NA           NA       Precheck meta
+#> 14           NA           NA          Check meta
 #> 15           NA           NA          Check meta
 #> 16           NA           NA          Check meta
 #> 17           NA           NA          Check meta
@@ -272,49 +272,49 @@ screen_dfs(example_data, example_meta)
 #> 27           NA           NA          Check meta
 #> 28           NA           NA          Check meta
 #> 29           NA           NA          Check meta
-#> 30           NA           NA          Check meta
-#> 31           NA           NA          Check meta
-#> 32           NA 3.768682e-03       Precheck time
-#> 33           NA 7.344007e-03       Precheck time
-#> 34           NA 5.362511e-03       Precheck time
-#> 35           NA 5.822897e-03    Precheck filters
-#> 36           NA 1.419067e-03  Precheck geography
-#> 37           NA 2.702713e-03  Precheck geography
-#> 38           NA 5.504370e-03          Check time
-#> 39           NA 2.800941e-03          Check time
-#> 40           NA 7.345200e-03       Check filters
-#> 41           NA 1.527071e-02       Check filters
-#> 42           NA 6.058693e-03       Check filters
-#> 43           NA 7.519960e-03       Check filters
-#> 44           NA 1.737928e-02       Check filters
-#> 45           NA 2.483511e-02       Check filters
-#> 46           NA 1.292896e-02     Check geography
-#> 47           NA 1.454353e-04     Check geography
-#> 48           NA 9.918213e-05     Check geography
-#> 49           NA 1.025200e-04     Check geography
-#> 50           NA 9.012222e-05     Check geography
-#> 51           NA 8.606911e-05     Check geography
-#> 52           NA 8.511543e-05     Check geography
-#> 53           NA 8.773804e-05     Check geography
-#> 54           NA 8.440018e-05     Check geography
-#> 55           NA 4.698944e-02     Check geography
-#> 56           NA 4.589868e-02     Check geography
-#> 57           NA 2.623749e-02     Check geography
-#> 58           NA 3.030300e-04     Check geography
-#> 59           NA 2.424717e-04     Check geography
-#> 60           NA 8.705378e-03     Check geography
-#> 61           NA 8.481979e-03     Check geography
-#> 62           NA 2.944708e-03     Check geography
-#> 63           NA 7.417870e-02     Check geography
-#> 64           NA 2.578306e-02     Check geography
-#> 65           NA 2.388477e-03     Check geography
-#> 66           NA 3.771639e-02       Check general
-#> 67           NA 4.826665e-01       Check general
-#> 68           NA 1.085877e-02    Check indicators
+#> 30           NA 3.637552e-03       Precheck time
+#> 31           NA 6.865501e-03       Precheck time
+#> 32           NA 4.828215e-03       Precheck time
+#> 33           NA 5.176067e-03    Precheck filters
+#> 34           NA 1.305103e-03  Precheck geography
+#> 35           NA 2.359629e-03  Precheck geography
+#> 36           NA 4.487753e-03          Check time
+#> 37           NA 2.461910e-03          Check time
+#> 38           NA 6.407022e-03       Check filters
+#> 39           NA 4.868507e-03       Check filters
+#> 40           NA 5.205870e-03       Check filters
+#> 41           NA 6.810427e-03       Check filters
+#> 42           NA 1.475430e-02       Check filters
+#> 43           NA 5.564928e-03       Check filters
+#> 44           NA 6.439924e-03     Check geography
+#> 45           NA 1.263618e-04     Check geography
+#> 46           NA 7.200241e-05     Check geography
+#> 47           NA 6.222725e-05     Check geography
+#> 48           NA 6.175041e-05     Check geography
+#> 49           NA 6.365776e-05     Check geography
+#> 50           NA 5.841255e-05     Check geography
+#> 51           NA 6.055832e-05     Check geography
+#> 52           NA 5.888939e-05     Check geography
+#> 53           NA 1.557803e-02     Check geography
+#> 54           NA 8.589029e-03     Check geography
+#> 55           NA 6.718636e-03     Check geography
+#> 56           NA 2.787113e-04     Check geography
+#> 57           NA 1.997948e-04     Check geography
+#> 58           NA 3.495693e-03     Check geography
+#> 59           NA 3.331184e-03     Check geography
+#> 60           NA 2.421141e-03     Check geography
+#> 61           NA 7.333755e-03     Check geography
+#> 62           NA 6.645679e-03     Check geography
+#> 63           NA 1.929760e-03     Check geography
+#> 64           NA 1.232862e-02       Check general
+#> 65           NA 5.227876e-02       Check general
+#> 66           NA 4.970551e-03    Check indicators
+#> 67           NA           NA    Check harmonised
+#> 68           NA           NA    Check harmonised
 #> 69           NA           NA    Check harmonised
 #> 70           NA           NA    Check harmonised
 #> 71           NA           NA    Check harmonised
-#> 72           NA           NA    Check harmonised
+#> 72           NA           NA           Check API
 #> 73           NA           NA           Check API
 #> 74           NA           NA           Check API
 #> 75           NA           NA           Check API

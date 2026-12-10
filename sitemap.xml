@@ -30,7 +30,7 @@
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_col_name.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_filter_items.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_loc_code.html</loc></url>
-<url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_ind_smushed.html</loc></url>
+<url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_filter_group_is_row.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_names_spaces.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_snake_case.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_var_characteristic.html</loc></url>
@@ -71,6 +71,7 @@
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_grp.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_vals.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_vals.html</loc></url>
+<url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_smushed.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_variables.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_ind_invalid_entry.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_col_name_dupe.html</loc></url>
@@ -78,7 +79,6 @@
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_dupe_label.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_dupe.html</loc></url>
-<url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_is_fil.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_match.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_stripped.html</loc></url>
 <url><loc>https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_filter_hint.html</loc></url>

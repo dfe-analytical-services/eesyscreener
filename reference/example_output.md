@@ -30,6 +30,10 @@ package, and 5 columns:
 
   URL to any guidance associated with the check
 
+- duration:
+
+  Duration of the individual check
+
 - stage:
 
   Stage group the listed check belongs to

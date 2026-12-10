@@ -326,8 +326,6 @@ file.
 
 These checks validate the names of columns in the data files.
 
-- [`check_col_ind_smushed()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_ind_smushed.md)
-  : Check that no indicator column names contain typical filter entries
 - [`check_col_names_spaces()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_names_spaces.md)
   : Check for spaces in variable names This function checks for spaces
   in the variable names of a given data frame.
@@ -362,8 +360,6 @@ validate core assumptions about the metadata file itself.
   : Check filter_group is not set for indicator rows
 - [`check_meta_fil_grp_dupe()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_dupe.md)
   : Check all of the filter_group values are unique
-- [`check_meta_fil_grp_is_fil()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_is_fil.md)
-  : Check that filter groups are filters
 - [`check_meta_fil_grp_match()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_match.md)
   : Check filter groups match in meta and data
 - [`check_meta_fil_grp_stripped()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_stripped.md)
@@ -513,6 +509,8 @@ DfE harmonised data standards.
   : Check ethnicity characteristic values against GSS standards
 - [`check_harmonised_eth_vals()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_vals.md)
   : Check ethnicity column values against GSS standards
+- [`check_harmonised_smushed()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_smushed.md)
+  : Check that no indicator column names contain typical filter entries
 - [`check_harmonised_variables()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_variables.md)
   : Check col names against harmonised data standards
 
@@ -526,6 +524,8 @@ DfE harmonised data standards.
   : Check if filter items or location names exceed character limit
 - [`check_api_char_loc_code()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_loc_code.md)
   : Check if location codes exceed a character limit
+- [`check_api_filter_group_is_row()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_filter_group_is_row.md)
+  : Check that filter groups are filters
 - [`check_data_dict_col_name()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_data_dict_col_name.md)
   : Check col_names against the data dictionary
 - [`check_data_dict_fil_item()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_data_dict_fil_item.md)

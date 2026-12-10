@@ -1,12 +1,12 @@
 pandoc: 3.8.3
-pkgdown: 2.2.0
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   assumptions_in_checks: assumptions_in_checks.html
   common_file_failures: common_file_failures.html
   duckplyr_fallbacks: duckplyr_fallbacks.html
   eesyscreener: eesyscreener.html
-last_built: 2026-06-23T13:23Z
+last_built: 2026-12-10T09:14Z
 urls:
   reference: https://dfe-analytical-services.github.io/eesyscreener/reference
   article: https://dfe-analytical-services.github.io/eesyscreener/articles

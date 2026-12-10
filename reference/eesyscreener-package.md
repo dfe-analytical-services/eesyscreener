@@ -17,20 +17,23 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Cam Race <cameron.race@education.gov.uk>
+**Maintainer**: Department for Education, England
+<explore.statistics@education.gov.uk> \[copyright holder\]
 
 Authors:
 
-- Cam Race <cameron.race@education.gov.uk>
-
 - Rich Bielby <richard.bielby@education.gov.uk>
   ([ORCID](https://orcid.org/0000-0001-9070-9969))
+
+- Cam Race <cameron.race@education.gov.uk>
 
 Other contributors:
 
 - Charlotte Foster <charlotte.foster@education.gov.uk> \[contributor\]
 
 - Lara Garbett <lara.garbett@education.gov.uk> \[contributor\]
+
+- Chris Hall <christopher.hall@education.gov.uk> \[contributor\]
 
 - Pauline Potts <pauline.potts@education.gov.uk> \[contributor\]
 
@@ -41,8 +44,3 @@ Other contributors:
 - Lauren Snaathorst <lauren.snaathorst@education.gov.uk> \[contributor\]
 
 - Bob Tarrant <robert.tarrant@education.gov.uk> \[contributor\]
-
-- Chris Hall <christopher.hall@education.gov.uk> \[contributor\]
-
-- Department for Education, England
-  <explore.statistics@education.gov.uk> \[copyright holder\]

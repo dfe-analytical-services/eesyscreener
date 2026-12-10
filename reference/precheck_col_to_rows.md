@@ -50,8 +50,8 @@ precheck_col_to_rows(example_data, example_meta)
 #> 1 col_to_rows   PASS
 #>                                                                                                      message
 #> 1 There are an equal number of rows in the metadata file (3) and non-mandatory columns in the data file (3).
-#>   guidance_url          duration
-#> 1           NA 0.0005326271 secs
+#>   guidance_url         duration
+#> 1           NA 0.000440836 secs
 precheck_col_to_rows(example_data, example_meta, verbose = TRUE)
 #> ✔ There are an equal number of rows in the metadata file (3) and non-mandatory columns in the data file (3).
 #>         check result
@@ -59,5 +59,5 @@ precheck_col_to_rows(example_data, example_meta, verbose = TRUE)
 #>                                                                                                      message
 #> 1 There are an equal number of rows in the metadata file (3) and non-mandatory columns in the data file (3).
 #>   guidance_url         duration
-#> 1           NA 0.002272367 secs
+#> 1           NA 0.001564503 secs
 ```

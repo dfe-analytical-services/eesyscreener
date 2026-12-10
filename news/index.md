@@ -1,5 +1,20 @@
 # Changelog
 
+## eesyscreener 0.3.3
+
+- Filter grouping column check moved to be an API data validation check
+- “Smushed” indicator name check moved to be a harmonised data standards
+  check
+
+## eesyscreener 0.3.2
+
+Data update to incorporate Bedfordshire and Cheshire historical codes.
+
+## eesyscreener 0.3.1
+
+Adding performance checks showing check duration for the more
+comutationally intesive checks.
+
 ## eesyscreener 0.3.0
 
 Significant rewrite of the package around a consistent
@@ -16,7 +31,7 @@ screening route.
 
 - [`check_col_var_start()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_var_start.md)
 - [`check_col_var_characteristic()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_var_characteristic.md)
-- [`check_col_ind_smushed()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_col_ind_smushed.md)
+- `check_col_ind_smushed()`
 - [`check_filter_ob_total()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_filter_ob_total.md)
   (migrated from `observational_total`)
 - [`check_filter_blanks()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_filter_blanks.md)

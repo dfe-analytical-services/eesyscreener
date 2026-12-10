@@ -279,8 +279,8 @@ while remaining readable:
 **Good naming:** -
 [`check_meta_dupe_label()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_dupe_label.md)
 – finds duplicate indicator labels in metadata -
-[`check_meta_fil_grp_is_fil()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_meta_fil_grp_is_fil.md)
-– validates that filter group items are valid filters -
+`check_meta_fil_grp_is_fil()` – validates that filter group items are
+valid filters -
 [`check_api_char_col_name()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_col_name.md)
 – validates column name length for API publishing -
 [`precheck_geog_level()`](https://dfe-analytical-services.github.io/eesyscreener/reference/precheck_geog_level.md)

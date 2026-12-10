@@ -41,6 +41,7 @@ If neither column is present the check passes immediately.
 Other check_harmonised:
 [`check_harmonised_eth_char_grp()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_grp.md),
 [`check_harmonised_eth_char_vals()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_vals.md),
+[`check_harmonised_smushed()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_smushed.md),
 [`check_harmonised_variables()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_variables.md)
 
 ## Examples

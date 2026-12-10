@@ -109,6 +109,14 @@ write.csv(example_data, data_path, row.names = FALSE)
 write.csv(example_meta, meta_path, row.names = FALSE)
 
 screen_csv(data_path, meta_path)
+#> duckdb keeps downloaded extensions and secrets in a temporary directory:
+#> ℹ /tmp/RtmpdrDPC2/duckdb
+#> This is removed when the R session ends.
+#> • Extensions are re-downloaded each session.
+#> • Secrets are lost.
+#> ℹ Run duckdb(shared_home = TRUE) (or create ~/.duckdb) to keep them (suitable for most users).
+#> ℹ Run duckdb(shared_home = FALSE) to accept the temporary directory (and silence this message).
+#> ℹ See ?duckdb_storage for details and alternatives.
 #> $results_table
 #>                       check result
 #> 1           filename_spaces   PASS
@@ -125,28 +133,26 @@ screen_csv(data_path, meta_path)
 #> 12         col_names_spaces   PASS
 #> 13           col_snake_case   PASS
 #> 14            col_var_start   PASS
-#> 15          col_ind_smushed   PASS
-#> 16   col_var_characteristic   PASS
-#> 17            meta_col_type   PASS
-#> 18             meta_ob_unit   PASS
-#> 19            meta_col_name   PASS
-#> 20          meta_dupe_label   PASS
-#> 21             meta_fil_grp   PASS
-#> 22        meta_fil_grp_dupe   PASS
-#> 23      meta_fil_grp_is_fil   PASS
-#> 24       meta_fil_grp_match   PASS
-#> 25    meta_fil_grp_stripped   PASS
-#> 26               meta_label   PASS
-#> 27         meta_filter_hint   PASS
-#> 28          meta_geog_catch   PASS
-#> 29        meta_indicator_dp   FAIL
-#> 30     meta_col_name_spaces   PASS
-#> 31       meta_col_name_dupe   PASS
-#> 32          meta_ind_dp_set   PASS
-#> 33       meta_ind_dp_values   FAIL
-#> 34            meta_ind_unit   PASS
-#> 35 meta_ind_unit_validation   PASS
-#> 36  meta_indicator_grouping   PASS
+#> 15   col_var_characteristic   PASS
+#> 16            meta_col_type   PASS
+#> 17             meta_ob_unit   PASS
+#> 18            meta_col_name   PASS
+#> 19          meta_dupe_label   PASS
+#> 20             meta_fil_grp   PASS
+#> 21        meta_fil_grp_dupe   PASS
+#> 22       meta_fil_grp_match   PASS
+#> 23    meta_fil_grp_stripped   PASS
+#> 24               meta_label   PASS
+#> 25         meta_filter_hint   PASS
+#> 26          meta_geog_catch   PASS
+#> 27        meta_indicator_dp   FAIL
+#> 28     meta_col_name_spaces   PASS
+#> 29       meta_col_name_dupe   PASS
+#> 30          meta_ind_dp_set   PASS
+#> 31       meta_ind_dp_values   FAIL
+#> 32            meta_ind_unit   PASS
+#> 33 meta_ind_unit_validation   PASS
+#> 34  meta_indicator_grouping   PASS
 #>                                                                                                       message
 #> 1                                                         'example.csv' does not have spaces in the filename.
 #> 2                                                    'example.meta.csv' does not have spaces in the filename.
@@ -162,28 +168,26 @@ screen_csv(data_path, meta_path)
 #> 12                                                 There are no spaces in the variable names in the datafile.
 #> 13                                      The variable names in the data file follow the snake_case convention.
 #> 14                                         All variable names in the data file start with a lowercase letter.
-#> 15                                                     No indicators found containing typical filter entries.
-#> 16      Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
-#> 17                                                                col_type is always 'Filter' or 'Indicator'.
-#> 18                                            No observational units have been included in the metadata file.
-#> 19                                            The col_name column is completed for every row in the metadata.
-#> 20                                                                                     All labels are unique.
-#> 21                                                         No indicators have a filter_grouping_column value.
+#> 15      Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
+#> 16                                                                col_type is always 'Filter' or 'Indicator'.
+#> 17                                            No observational units have been included in the metadata file.
+#> 18                                            The col_name column is completed for every row in the metadata.
+#> 19                                                                                     All labels are unique.
+#> 20                                                         No indicators have a filter_grouping_column value.
+#> 21                                                                        There are no filter groups present.
 #> 22                                                                        There are no filter groups present.
 #> 23                                                                        There are no filter groups present.
-#> 24                                                                        There are no filter groups present.
-#> 25                                                                        There are no filter groups present.
-#> 26                                               The label column is completed for every row in the metadata.
-#> 27                                                                    No indicators have a filter_hint value.
-#> 28                                                     No filters appear to be mislabelled geography columns.
-#> 29                                        Filters should not have an indicator_dp value in the metadata file.
-#> 30                                                                There are no spaces in the col_name values.
-#> 31                                                                            All col_name values are unique.
-#> 32                                                   The indicator_dp column is completed for all indicators.
-#> 33   The indicator_dp column must only contain blanks, zero, or positive integer values in the metadata file.
-#> 34                                                                   No filters have an indicator_unit value.
-#> 35                                                                       The indicator_unit values are valid.
-#> 36                                                               No filters have an indicator_grouping value.
+#> 24                                               The label column is completed for every row in the metadata.
+#> 25                                                                    No indicators have a filter_hint value.
+#> 26                                                     No filters appear to be mislabelled geography columns.
+#> 27                                        Filters should not have an indicator_dp value in the metadata file.
+#> 28                                                                There are no spaces in the col_name values.
+#> 29                                                                            All col_name values are unique.
+#> 30                                                   The indicator_dp column is completed for all indicators.
+#> 31   The indicator_dp column must only contain blanks, zero, or positive integer values in the metadata file.
+#> 32                                                                   No filters have an indicator_unit value.
+#> 33                                                                       The indicator_unit values are valid.
+#> 34                                                               No filters have an indicator_grouping value.
 #>    guidance_url     duration               stage
 #> 1            NA           NA            filename
 #> 2            NA           NA            filename
@@ -192,18 +196,18 @@ screen_csv(data_path, meta_path)
 #> 5            NA           NA            filename
 #> 6            NA           NA    Precheck columns
 #> 7            NA           NA    Precheck columns
-#> 8            NA 5.626678e-05    Precheck columns
-#> 9            NA 3.876686e-04    Precheck columns
-#> 10           NA 1.597404e-04 Precheck cross-file
-#> 11           NA 2.747536e-03 Precheck cross-file
+#> 8            NA 3.886223e-05    Precheck columns
+#> 9            NA 3.037453e-04    Precheck columns
+#> 10           NA 1.170635e-04 Precheck cross-file
+#> 11           NA 2.318144e-03 Precheck cross-file
 #> 12           NA           NA       Check columns
 #> 13           NA           NA       Check columns
 #> 14           NA           NA       Check columns
 #> 15           NA           NA       Check columns
-#> 16           NA           NA       Check columns
+#> 16           NA           NA       Precheck meta
 #> 17           NA           NA       Precheck meta
 #> 18           NA           NA       Precheck meta
-#> 19           NA           NA       Precheck meta
+#> 19           NA           NA          Check meta
 #> 20           NA           NA          Check meta
 #> 21           NA           NA          Check meta
 #> 22           NA           NA          Check meta
@@ -219,8 +223,6 @@ screen_csv(data_path, meta_path)
 #> 32           NA           NA          Check meta
 #> 33           NA           NA          Check meta
 #> 34           NA           NA          Check meta
-#> 35           NA           NA          Check meta
-#> 36           NA           NA          Check meta
 #> 
 #> $overall_stage
 #> [1] "Check meta checks"
@@ -254,14 +256,12 @@ screen_csv(
 #> ✔ There are no spaces in the variable names in the datafile.
 #> ✔ The variable names in the data file follow the snake_case convention.
 #> ✔ All variable names in the data file start with a lowercase letter.
-#> ✔ No indicators found containing typical filter entries.
 #> ✔ Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
 #> ✔ col_type is always 'Filter' or 'Indicator'.
 #> ✔ No observational units have been included in the metadata file.
 #> ✔ The col_name column is completed for every row in the metadata.
 #> ✔ All labels are unique.
 #> ✔ No indicators have a filter_grouping_column value.
-#> ✔ There are no filter groups present.
 #> ✔ There are no filter groups present.
 #> ✔ There are no filter groups present.
 #> ✔ There are no filter groups present.
@@ -292,28 +292,26 @@ screen_csv(
 #> 12         col_names_spaces   PASS
 #> 13           col_snake_case   PASS
 #> 14            col_var_start   PASS
-#> 15          col_ind_smushed   PASS
-#> 16   col_var_characteristic   PASS
-#> 17            meta_col_type   PASS
-#> 18             meta_ob_unit   PASS
-#> 19            meta_col_name   PASS
-#> 20          meta_dupe_label   PASS
-#> 21             meta_fil_grp   PASS
-#> 22        meta_fil_grp_dupe   PASS
-#> 23      meta_fil_grp_is_fil   PASS
-#> 24       meta_fil_grp_match   PASS
-#> 25    meta_fil_grp_stripped   PASS
-#> 26               meta_label   PASS
-#> 27         meta_filter_hint   PASS
-#> 28          meta_geog_catch   PASS
-#> 29        meta_indicator_dp   FAIL
-#> 30     meta_col_name_spaces   PASS
-#> 31       meta_col_name_dupe   PASS
-#> 32          meta_ind_dp_set   PASS
-#> 33       meta_ind_dp_values   FAIL
-#> 34            meta_ind_unit   PASS
-#> 35 meta_ind_unit_validation   PASS
-#> 36  meta_indicator_grouping   PASS
+#> 15   col_var_characteristic   PASS
+#> 16            meta_col_type   PASS
+#> 17             meta_ob_unit   PASS
+#> 18            meta_col_name   PASS
+#> 19          meta_dupe_label   PASS
+#> 20             meta_fil_grp   PASS
+#> 21        meta_fil_grp_dupe   PASS
+#> 22       meta_fil_grp_match   PASS
+#> 23    meta_fil_grp_stripped   PASS
+#> 24               meta_label   PASS
+#> 25         meta_filter_hint   PASS
+#> 26          meta_geog_catch   PASS
+#> 27        meta_indicator_dp   FAIL
+#> 28     meta_col_name_spaces   PASS
+#> 29       meta_col_name_dupe   PASS
+#> 30          meta_ind_dp_set   PASS
+#> 31       meta_ind_dp_values   FAIL
+#> 32            meta_ind_unit   PASS
+#> 33 meta_ind_unit_validation   PASS
+#> 34  meta_indicator_grouping   PASS
 #>                                                                                                       message
 #> 1                                                            'data.csv' does not have spaces in the filename.
 #> 2                                                       'data.meta.csv' does not have spaces in the filename.
@@ -329,28 +327,26 @@ screen_csv(
 #> 12                                                 There are no spaces in the variable names in the datafile.
 #> 13                                      The variable names in the data file follow the snake_case convention.
 #> 14                                         All variable names in the data file start with a lowercase letter.
-#> 15                                                     No indicators found containing typical filter entries.
-#> 16      Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
-#> 17                                                                col_type is always 'Filter' or 'Indicator'.
-#> 18                                            No observational units have been included in the metadata file.
-#> 19                                            The col_name column is completed for every row in the metadata.
-#> 20                                                                                     All labels are unique.
-#> 21                                                         No indicators have a filter_grouping_column value.
+#> 15      Neither 'characteristic' nor 'characteristic_group' were found as listed fields in the metadata file.
+#> 16                                                                col_type is always 'Filter' or 'Indicator'.
+#> 17                                            No observational units have been included in the metadata file.
+#> 18                                            The col_name column is completed for every row in the metadata.
+#> 19                                                                                     All labels are unique.
+#> 20                                                         No indicators have a filter_grouping_column value.
+#> 21                                                                        There are no filter groups present.
 #> 22                                                                        There are no filter groups present.
 #> 23                                                                        There are no filter groups present.
-#> 24                                                                        There are no filter groups present.
-#> 25                                                                        There are no filter groups present.
-#> 26                                               The label column is completed for every row in the metadata.
-#> 27                                                                    No indicators have a filter_hint value.
-#> 28                                                     No filters appear to be mislabelled geography columns.
-#> 29                                        Filters should not have an indicator_dp value in the metadata file.
-#> 30                                                                There are no spaces in the col_name values.
-#> 31                                                                            All col_name values are unique.
-#> 32                                                   The indicator_dp column is completed for all indicators.
-#> 33   The indicator_dp column must only contain blanks, zero, or positive integer values in the metadata file.
-#> 34                                                                   No filters have an indicator_unit value.
-#> 35                                                                       The indicator_unit values are valid.
-#> 36                                                               No filters have an indicator_grouping value.
+#> 24                                               The label column is completed for every row in the metadata.
+#> 25                                                                    No indicators have a filter_hint value.
+#> 26                                                     No filters appear to be mislabelled geography columns.
+#> 27                                        Filters should not have an indicator_dp value in the metadata file.
+#> 28                                                                There are no spaces in the col_name values.
+#> 29                                                                            All col_name values are unique.
+#> 30                                                   The indicator_dp column is completed for all indicators.
+#> 31   The indicator_dp column must only contain blanks, zero, or positive integer values in the metadata file.
+#> 32                                                                   No filters have an indicator_unit value.
+#> 33                                                                       The indicator_unit values are valid.
+#> 34                                                               No filters have an indicator_grouping value.
 #>    guidance_url    duration               stage
 #> 1            NA          NA            filename
 #> 2            NA          NA            filename
@@ -359,18 +355,18 @@ screen_csv(
 #> 5            NA          NA            filename
 #> 6            NA          NA    Precheck columns
 #> 7            NA          NA    Precheck columns
-#> 8            NA 0.001621246    Precheck columns
-#> 9            NA 0.002021790    Precheck columns
-#> 10           NA 0.001695871 Precheck cross-file
-#> 11           NA 0.004339457 Precheck cross-file
+#> 8            NA 0.001167297    Precheck columns
+#> 9            NA 0.001446009    Precheck columns
+#> 10           NA 0.001286507 Precheck cross-file
+#> 11           NA 0.003410339 Precheck cross-file
 #> 12           NA          NA       Check columns
 #> 13           NA          NA       Check columns
 #> 14           NA          NA       Check columns
 #> 15           NA          NA       Check columns
-#> 16           NA          NA       Check columns
+#> 16           NA          NA       Precheck meta
 #> 17           NA          NA       Precheck meta
 #> 18           NA          NA       Precheck meta
-#> 19           NA          NA       Precheck meta
+#> 19           NA          NA          Check meta
 #> 20           NA          NA          Check meta
 #> 21           NA          NA          Check meta
 #> 22           NA          NA          Check meta
@@ -386,8 +382,6 @@ screen_csv(
 #> 32           NA          NA          Check meta
 #> 33           NA          NA          Check meta
 #> 34           NA          NA          Check meta
-#> 35           NA          NA          Check meta
-#> 36           NA          NA          Check meta
 #> 
 #> $overall_stage
 #> [1] "Check meta checks"

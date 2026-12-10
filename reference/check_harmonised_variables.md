@@ -37,7 +37,8 @@ a single row data frame
 Other check_harmonised:
 [`check_harmonised_eth_char_grp()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_grp.md),
 [`check_harmonised_eth_char_vals()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_char_vals.md),
-[`check_harmonised_eth_vals()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_vals.md)
+[`check_harmonised_eth_vals()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_eth_vals.md),
+[`check_harmonised_smushed()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_harmonised_smushed.md)
 
 ## Examples
 

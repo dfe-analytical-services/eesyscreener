@@ -39,7 +39,8 @@ a single row data frame
 Other check_api:
 [`check_api_char_col_label()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_col_label.md),
 [`check_api_char_col_name()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_col_name.md),
-[`check_api_char_loc_code()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_loc_code.md)
+[`check_api_char_loc_code()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_char_loc_code.md),
+[`check_api_filter_group_is_row()`](https://dfe-analytical-services.github.io/eesyscreener/reference/check_api_filter_group_is_row.md)
 
 ## Examples
 
