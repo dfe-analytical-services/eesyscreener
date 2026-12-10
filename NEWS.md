@@ -1,7 +1,7 @@
 # eesyscreener 0.3.3
 
 * Filter grouping column check moved to be an API data validation check
-* "Smushed" indicator name check moved to be a harmonisaed data standards check
+* "Smushed" indicator name check moved to be a harmonised data standards check
 
 # eesyscreener 0.3.2
 
