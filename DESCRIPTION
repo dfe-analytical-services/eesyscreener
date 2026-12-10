@@ -36,6 +36,7 @@ Imports:
     stats,
     stringr,
     tidyr,
+    tools,
     utils
 Suggests:
     dfeR,
