@@ -6,13 +6,13 @@
 #'
 #' @inherit check_filename_spaces return
 #'
-#' @family check_meta
+#' @family check_api
 #'
 #' @examples
-#' check_meta_fil_grp_is_fil(example_meta)
-#' check_meta_fil_grp_is_fil(example_meta, verbose = TRUE)
+#' check_api_filter_group_is_row(example_meta)
+#' check_api_filter_group_is_row(example_meta, verbose = TRUE)
 #' @export
-check_meta_fil_grp_is_fil <- function(
+check_api_filter_group_is_row <- function(
   meta,
   verbose = FALSE,
   stop_on_error = FALSE

@@ -107,7 +107,6 @@ screen_dfs <- function(
       check_col_names_spaces(data, vb, soe),
       check_col_snake_case(data, vb, soe),
       check_col_var_start(data, vb, soe),
-      check_col_ind_smushed(meta, vb, soe),
       check_col_var_characteristic(meta, vb, soe)
     ),
     "Check columns",
@@ -145,7 +144,6 @@ screen_dfs <- function(
       check_meta_dupe_label(meta, vb, soe),
       check_meta_fil_grp(meta, vb, soe),
       check_meta_fil_grp_dupe(meta, vb, soe),
-      check_meta_fil_grp_is_fil(meta, vb, soe),
       check_meta_fil_grp_match(data, meta, vb, soe),
       check_meta_fil_grp_stripped(data, meta, vb, soe),
       check_meta_label(meta, vb, soe),
@@ -342,6 +340,7 @@ screen_dfs <- function(
     res <- run_and_log_check(
       all_results,
       rbind(
+        check_harmonised_smushed(meta, vb, soe),
         check_harmonised_variables(meta, vb, soe),
         check_harmonised_eth_vals(data, vb, soe),
         check_harmonised_eth_char_grp(data, vb, soe),
@@ -366,6 +365,7 @@ screen_dfs <- function(
     check_api_char_col_name(data, vb, soe),
     check_api_char_col_label(meta, vb, soe),
     check_api_char_loc_code(data, vb, soe),
+    check_api_filter_group_is_row(meta, vb, soe),
     check_api_char_filter_items(data, meta, vb, soe)
   )
 

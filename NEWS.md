@@ -1,3 +1,16 @@
+# eesyscreener 0.3.3
+
+* Filter grouping column check moved to be an API data validation check
+* "Smushed" indicator name check moved to be a harmonised data standards check
+
+# eesyscreener 0.3.2
+
+Data update to incorporate Bedfordshire and Cheshire historical codes.
+
+# eesyscreener 0.3.1
+
+Adding performance checks showing check duration for the more comutationally intesive checks.
+
 # eesyscreener 0.3.0
 
 Significant rewrite of the package around a consistent `screen_csv()` /

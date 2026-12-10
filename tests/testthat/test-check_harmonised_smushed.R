@@ -1,6 +1,6 @@
 test_that("passes when no indicators contain filter entry substrings", {
-  expect_equal(check_col_ind_smushed(example_meta)$result, "PASS")
-  expect_no_error(check_col_ind_smushed(example_meta, stop_on_error = TRUE))
+  expect_equal(check_harmonised_smushed(example_meta)$result, "PASS")
+  expect_no_error(check_harmonised_smushed(example_meta, stop_on_error = TRUE))
 })
 
 test_that("fails with one smushed indicator (singular message)", {
@@ -16,14 +16,13 @@ test_that("fails with one smushed indicator (singular message)", {
       filter_grouping_column = "",
       filter_default = ""
     ))
-  result <- check_col_ind_smushed(bad_meta)
-  expect_equal(result$result, "FAIL")
+  result <- check_harmonised_smushed(bad_meta)
+  expect_equal(result$result, "WARNING")
   expect_true(grepl("enrolment_male", result$message))
   expect_true(grepl("indicator appears", result$message))
-  expect_error(check_col_ind_smushed(bad_meta, stop_on_error = TRUE))
 })
 
-test_that("fails with multiple smushed indicators (plural message)", {
+test_that("Warning when multiple smushed indicators (plural message)", {
   bad_meta <- example_meta |>
     rbind(data.frame(
       col_name = c("enrolment_male", "enrolment_female"),
@@ -36,18 +35,17 @@ test_that("fails with multiple smushed indicators (plural message)", {
       filter_grouping_column = "",
       filter_default = ""
     ))
-  result <- check_col_ind_smushed(bad_meta)
-  expect_equal(result$result, "FAIL")
+  result <- check_harmonised_smushed(bad_meta)
+  expect_equal(result$result, "WARNING")
   expect_true(grepl("enrolment_male", result$message))
   expect_true(grepl("enrolment_female", result$message))
   expect_true(grepl("indicators appear", result$message))
-  expect_error(check_col_ind_smushed(bad_meta, stop_on_error = TRUE))
 })
 
 test_that("passes when filter columns contain filter substrings", {
   filter_meta <- example_meta
   filter_meta$col_name[1] <- "male_female"
-  expect_equal(check_col_ind_smushed(filter_meta)$result, "PASS")
+  expect_equal(check_harmonised_smushed(filter_meta)$result, "PASS")
 })
 
 test_that("check is case-insensitive for substrings", {
@@ -63,7 +61,7 @@ test_that("check is case-insensitive for substrings", {
       filter_grouping_column = "",
       filter_default = ""
     ))
-  result <- check_col_ind_smushed(bad_meta)
-  expect_equal(result$result, "FAIL")
+  result <- check_harmonised_smushed(bad_meta)
+  expect_equal(result$result, "WARNING")
   expect_true(grepl("enrolment_MALE", result$message))
 })
