@@ -125,3 +125,41 @@ test_that("passes silently when expected columns are absent from data", {
   result <- check_geog_level_completed(regional_no_cols)
   expect_equal(result$result, "PASS")
 })
+
+test_that("a column called level cannot hide missing campus values", {
+  data <- data.frame(
+    geographic_level = c("School", "Campus", "Campus"),
+    level = c("Total", "Total", "Female"),
+    campus_code = c(NA, NA, "M0781701"),
+    campus_name = c(NA, "Main site", "")
+  )
+
+  result <- check_geog_level_completed(data)
+  expect_equal(result$result, "FAIL")
+  expect_match(result$message, "campus_code")
+  expect_match(result$message, "campus_name")
+})
+
+test_that("whitespace-only campus names are incomplete", {
+  data <- data.frame(
+    geographic_level = "Campus",
+    campus_code = "M0781701",
+    campus_name = "  \t "
+  )
+
+  result <- check_geog_level_completed(data)
+  expect_equal(result$result, "FAIL")
+  expect_match(result$message, "campus_name")
+})
+
+test_that("fails when campus columns are blank on Campus rows", {
+  data <- example_data[1:2, ] |>
+    dplyr::mutate(
+      geographic_level = "Campus",
+      campus_code = c("C1", NA),
+      campus_name = c("North campus", "South campus")
+    )
+  result <- check_geog_level_completed(data)
+  expect_equal(result$result, "FAIL")
+  expect_match(result$message, "campus_code")
+})

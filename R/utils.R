@@ -670,3 +670,109 @@ run_and_log_check <- function(
   }
   list(all_results = all_results, early_return = FALSE)
 }
+
+#' Get the geographic levels that can be the parent of a Campus
+#'
+#' A Campus must have a parent School, Provider or Institution. This matches
+#' the campus parent levels used by EES when importing data.
+#'
+#' @keywords internal
+#' @noRd
+#' @returns data.frame with a row per parent level, and columns
+#' `geographic_level`, `code_field` and `name_field`
+get_campus_parent_levels <- function() {
+  parent_levels <- c("School", "Provider", "Institution")
+  eesyscreener::geography_df[
+    eesyscreener::geography_df$geographic_level %in% parent_levels,
+    c("geographic_level", "code_field", "name_field")
+  ]
+}
+
+# School and Provider can be imported alone. Institution requires Campus.
+is_single_parent_file <- function(levels_present) {
+  parents <- setdiff(levels_present, "Campus")
+  length(parents) == 1 &&
+    parents %in% get_campus_parent_levels()$geographic_level &&
+    (parents != "Institution" || "Campus" %in% levels_present)
+}
+
+no_campus_result <- function(test_name, start_time, verbose, stop_on_error) {
+  test_output(
+    test_name,
+    "PASS",
+    "There is no Campus level data in the data file.",
+    duration = Sys.time() - start_time,
+    verbose = verbose,
+    stop_on_error = stop_on_error
+  )
+}
+
+#' Get the distinct campus and parent combinations from Campus rows
+#'
+#' Runs a single query and only collects the distinct combinations, so it is
+#' safe to use on large lazy data. Blank strings are returned as NA, as are
+#' whitespace-only strings in all columns except `campus_code`. Any campus or
+#' parent column that isn't in the data is returned as all NA.
+#'
+#' @param data data.frame of the data file being screened
+#' @keywords internal
+#' @noRd
+#' @returns data.frame of character columns, plus `n`, the number of rows in
+#' the data for each combination. Has no rows if there are no Campus rows
+get_campus_combos <- function(data) {
+  parent_levels <- get_campus_parent_levels()
+  cols <- c(
+    get_geog_level_cols("Campus"),
+    parent_levels$code_field,
+    parent_levels$name_field
+  )
+  present_cols <- intersect(cols, dplyr::tbl_vars(data))
+
+  combos <- data |>
+    dplyr::filter(.data$geographic_level == "Campus") |>
+    dplyr::count(!!!rlang::syms(present_cols)) |>
+    dplyr::collect() |>
+    as.data.frame()
+  combos <- combos[combos$n > 0, , drop = FALSE]
+
+  for (col in present_cols) {
+    values <- as.character(combos[[col]])
+    # Whitespace-only campus codes are kept so check_geog_campus_code() can
+    # flag them, as check_geog_level_completed() doesn't treat them as blank
+    is_blank <- if (col == "campus_code") {
+      values %in% ""
+    } else {
+      trimws(values) %in% ""
+    }
+    values[is_blank] <- NA_character_
+    combos[[col]] <- values
+  }
+  for (col in setdiff(cols, present_cols)) {
+    combos[[col]] <- rep(NA_character_, nrow(combos))
+  }
+
+  combos
+}
+
+#' Format values for use in a check message
+#'
+#' Quotes and comma separates the values. Only the first `max_values` are
+#' listed, to keep messages readable when a file has thousands of failures.
+#'
+#' @param values character vector of values
+#' @param max_values maximum number of values to list
+#' @keywords internal
+#' @noRd
+#' @returns single string
+format_message_values <- function(values, max_values = 10) {
+  formatted <- paste0(
+    "'",
+    paste0(utils::head(values, max_values), collapse = "', '"),
+    "'"
+  )
+  extra <- length(values) - max_values
+  if (extra > 0) {
+    formatted <- paste0(formatted, " and ", extra, " more")
+  }
+  formatted
+}

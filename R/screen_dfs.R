@@ -265,6 +265,7 @@ screen_dfs <- function(
   }
 
   # Check geography -----------------------------------------------------------
+  campus_combos <- get_campus_combos(data)
   res <- run_and_log_check(
     all_results,
     rbind(
@@ -284,6 +285,11 @@ screen_dfs <- function(
       check_geog_region_col_present(data, vb, soe),
       check_geog_region_for_la(data, vb, soe),
       check_geog_region_for_lad(data, vb, soe),
+      check_geog_campus_code(data, vb, soe, campus_combos),
+      check_geog_campus_parent(data, vb, soe, campus_combos),
+      check_geog_campus_parent_type(data, vb, soe, campus_combos),
+      check_geog_campus_parent_rows(data, vb, soe, campus_combos),
+      check_geog_campus_dupe_parent(data, vb, soe, campus_combos),
       check_geog_na(data, vb, soe),
       check_geog_na_code(data, vb, soe),
       check_geog_other_code_dupes(data, vb, soe),

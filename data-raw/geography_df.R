@@ -1,5 +1,5 @@
 geography_df <- data.frame(
-  row_number = 1:18,
+  row_number = 1:19,
   geographic_level = c(
     "National",
     "Regional",
@@ -18,7 +18,8 @@ geography_df <- data.frame(
     "Provider",
     "Institution",
     "Planning area",
-    "Police force area"
+    "Police force area",
+    "Campus"
   ),
   code_field = c(
     "country_code",
@@ -38,7 +39,8 @@ geography_df <- data.frame(
     "provider_ukprn",
     "institution_id",
     "planning_area_code",
-    "pfa_code"
+    "pfa_code",
+    "campus_code"
   ),
   name_field = c(
     "country_name",
@@ -58,7 +60,8 @@ geography_df <- data.frame(
     "provider_name",
     "institution_name",
     "planning_area_name",
-    "pfa_name"
+    "pfa_name",
+    "campus_name"
   ),
   code_field_secondary = c(
     NA,
@@ -75,6 +78,7 @@ geography_df <- data.frame(
     NA,
     NA,
     "school_laestab",
+    NA,
     NA,
     NA,
     NA,

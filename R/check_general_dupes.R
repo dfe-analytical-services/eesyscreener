@@ -4,11 +4,13 @@
 #' Nevermind, read on anyway...
 #'
 #' Checks for duplicate rows across observational unit and filter columns.
-#' School, Provider, Institution, and Planning area rows are handled specially:
-#' when data contains exclusively School or Provider rows, only Institution and
-#' Planning area rows are excluded before checking. In all other cases, School,
-#' Provider, Institution, and Planning area rows are all excluded from the
-#' duplicate check.
+#' School, Provider, Institution, Campus, and Planning area rows are handled
+#' specially: when data contains exclusively School or Provider rows, only
+#' Institution and Planning area rows are excluded before checking. Campus rows
+#' sit alongside their parent's rows, so files with only School, Provider or
+#' Institution rows and their Campus rows are also checked. In all other cases,
+#' School, Provider, Institution, Campus, and Planning area rows are all
+#' excluded from the duplicate check.
 #'
 #' This check is intended to catch cases where there are multiple observation
 #' values for any option that users would be able to select in the table on
@@ -57,20 +59,28 @@ check_general_dupes <- function(
     dplyr::distinct(.data$geographic_level) |>
     dplyr::pull("geographic_level")
 
-  school_provider_only <- length(levels_present) == 1 &&
-    levels_present %in% c("School", "Provider")
+  has_campus <- "Campus" %in% levels_present
+  single_parent <- is_single_parent_file(levels_present)
 
-  if (school_provider_only) {
+  if (single_parent && !"Institution" %in% levels_present) {
     exclude_levels <- c("Institution", "Planning area")
     note <- paste0(
       "Note that Institution and Planning area rows were",
       " not included in this check."
     )
+  } else if (single_parent) {
+    exclude_levels <- "Planning area"
+    note <- "Note that Planning area rows were not included in this check."
   } else {
-    exclude_levels <- c("School", "Provider", "Institution", "Planning area")
+    exclude_levels <- c(
+      get_campus_parent_levels()$geographic_level,
+      if (has_campus) "Campus",
+      "Planning area"
+    )
     note <- paste0(
-      "Note that School, Provider, Institution, and Planning area rows",
-      " were not included in this check."
+      "Note that School, Provider, Institution, ",
+      if (has_campus) "Campus, ",
+      "and Planning area rows were not included in this check."
     )
   }
 
