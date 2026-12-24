@@ -2,6 +2,25 @@
 
 * Filter grouping column check moved to be an API data validation check
 * "Smushed" indicator name check moved to be a harmonised data standards check
+* New `Campus` geographic level (`campus_code`, `campus_name`). Campus rows
+  may carry their parent School, Provider or Institution columns, and
+  School + Campus, Provider + Campus or Institution + Campus data counts as a
+  single level
+* `check_general_dupes()` now checks for duplicates in files with only Campus
+  rows and their parent rows
+* Geographic completeness checks now work when a file has a column named
+  `level` and reject whitespace-only campus names
+* New checks for Campus rows:
+  * `check_geog_campus_code()` fails campus codes that aren't one letter
+    followed by 7 digits
+  * `check_geog_campus_parent()` fails Campus rows without both the code and
+    name of a parent School, Provider or Institution
+  * `check_geog_campus_parent_type()` fails files where Campus rows have more
+    than one type of parent
+  * `check_geog_campus_parent_rows()` fails files where the parent of a Campus
+    row has no matching row of its own
+  * `check_geog_campus_dupe_parent()` fails campus codes that appear under more
+    than one parent
 
 # eesyscreener 0.3.2
 

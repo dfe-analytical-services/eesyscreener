@@ -144,3 +144,36 @@ test_that("return_dupes excludes rows at excluded geographic levels", {
   result <- check_general_dupes(mixed_data, example_meta, return_dupes = TRUE)
   expect_equal(nrow(result), 0)
 })
+
+test_that("detects duplicates when a parent level is alongside Campus", {
+  for (level in c("School", "Provider", "Institution")) {
+    data <- example_data[1:2, ] |>
+      dplyr::mutate(
+        geographic_level = c(level, "Campus"),
+        campus_code = c(NA, "M0781701"),
+        campus_name = c(NA, "Main site")
+      )
+    expect_equal(check_general_dupes(data, example_meta)$result, "PASS")
+
+    dupe_parent <- rbind(data, data[1, ])
+    result <- check_general_dupes(dupe_parent, example_meta)
+    expect_equal(result$result, "FAIL", label = paste(level, "duplicate"))
+
+    dupe_campus <- rbind(data, data[2, ])
+    result <- check_general_dupes(dupe_campus, example_meta)
+    expect_equal(
+      result$result,
+      "FAIL",
+      label = paste(level, "Campus duplicate")
+    )
+  }
+})
+
+test_that("ignores Campus rows alongside levels that aren't their parent", {
+  campus_row <- example_data[1, ] |>
+    dplyr::mutate(geographic_level = "Campus")
+  mixed_data <- rbind(example_data, campus_row, campus_row)
+  result <- check_general_dupes(mixed_data, example_meta)
+  expect_equal(result$result, "PASS")
+  expect_match(result$message, "Institution, Campus, and Planning area")
+})

@@ -1,8 +1,8 @@
 #' Check for rows ignored by the EES table tool
 #'
 #' Identifies rows at geographic levels that are ignored by the EES table tool:
-#' School, Provider, Institution, and Planning area. Highlights in the message
-#' if any such rows are present alongside other levels, and fails if:
+#' School, Provider, Institution, Campus and Planning area. Highlights in the
+#' message if any such rows are present alongside other levels, and fails if:
 #' - School and Provider data have been mixed together
 #' OR
 #' - The file only contains Planning area or Institution data
@@ -52,7 +52,11 @@ check_geog_ignored_rows <- function(
   }
 
   # Count rows that will be ignored by the table tool
-  ignored_levels <- c("School", "Provider", "Institution", "Planning area")
+  ignored_levels <- c(
+    get_campus_parent_levels()$geographic_level,
+    "Campus",
+    "Planning area"
+  )
   potential_ignored_rows <- data |>
     dplyr::filter(.data$geographic_level %in% ignored_levels) |>
     dplyr::count() |>
@@ -74,10 +78,7 @@ check_geog_ignored_rows <- function(
     dplyr::distinct(.data$geographic_level) |>
     dplyr::pull("geographic_level")
 
-  # Single School or Provider level data is acceptable
-  if (
-    length(levels_present) == 1 && levels_present %in% c("School", "Provider")
-  ) {
+  if (is_single_parent_file(levels_present)) {
     return(test_output(
       test_name,
       "PASS",
@@ -110,7 +111,7 @@ check_geog_ignored_rows <- function(
     "PASS",
     cli::pluralize(
       "{potential_ignored_rows} row{?s} will be ignored by the EES table ",
-      "tool, at School, Provider, Institution, or Planning area level."
+      "tool, at School, Provider, Institution, Campus or Planning area level."
     ),
     duration = Sys.time() - start_time,
     verbose = verbose,

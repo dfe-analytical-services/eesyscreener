@@ -20,8 +20,8 @@ a single row data frame
 }
 \description{
 Identifies rows at geographic levels that are ignored by the EES table tool:
-School, Provider, Institution, and Planning area. Highlights in the message
-if any such rows are present alongside other levels, and fails if:
+School, Provider, Institution, Campus and Planning area. Highlights in the
+message if any such rows are present alongside other levels, and fails if:
 \itemize{
 \item School and Provider data have been mixed together
 OR
@@ -33,6 +33,11 @@ check_geog_ignored_rows(example_data)
 }
 \seealso{
 Other check_geog:
+\code{\link[=check_geog_campus_code]{check_geog_campus_code()}},
+\code{\link[=check_geog_campus_dupe_parent]{check_geog_campus_dupe_parent()}},
+\code{\link[=check_geog_campus_parent]{check_geog_campus_parent()}},
+\code{\link[=check_geog_campus_parent_rows]{check_geog_campus_parent_rows()}},
+\code{\link[=check_geog_campus_parent_type]{check_geog_campus_parent_type()}},
 \code{\link[=check_geog_country_combos]{check_geog_country_combos()}},
 \code{\link[=check_geog_eda_combos]{check_geog_eda_combos()}},
 \code{\link[=check_geog_la_col_present]{check_geog_la_col_present()}},

@@ -42,9 +42,11 @@ The \code{compatible_levels} table inside this function encodes which
 \code{geographic_level} values are allowed to have each geography's columns
 populated. For most geographies this means: the level itself, plus any
 lower-level geographies that are geographically nested within it (e.g.
-School, Ward). RSC regions, MATs, and Sponsors are treated differently —
-they do not map onto the standard regional hierarchy, so Regional columns
-are not expected to be populated for those rows.
+School, Ward). A Campus row is also expected to carry its parent School,
+Provider or Institution columns. RSC regions, MATs, and Sponsors are
+treated differently — they do not map onto the standard regional
+hierarchy, so Regional columns are not expected to be populated for those
+rows.
 
 Two exceptions apply:
 \itemize{
@@ -61,6 +63,11 @@ check_geog_overcompleted_cols(example_data, example_meta, verbose = TRUE)
 }
 \seealso{
 Other check_geog:
+\code{\link[=check_geog_campus_code]{check_geog_campus_code()}},
+\code{\link[=check_geog_campus_dupe_parent]{check_geog_campus_dupe_parent()}},
+\code{\link[=check_geog_campus_parent]{check_geog_campus_parent()}},
+\code{\link[=check_geog_campus_parent_rows]{check_geog_campus_parent_rows()}},
+\code{\link[=check_geog_campus_parent_type]{check_geog_campus_parent_type()}},
 \code{\link[=check_geog_country_combos]{check_geog_country_combos()}},
 \code{\link[=check_geog_eda_combos]{check_geog_eda_combos()}},
 \code{\link[=check_geog_ignored_rows]{check_geog_ignored_rows()}},

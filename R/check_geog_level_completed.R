@@ -2,7 +2,8 @@
 #'
 #' For each geographic level present in the data, checks that the associated
 #' columns (code field, name field, and secondary code field where applicable)
-#' contain no NA values. The `new_la_code` column is excluded from this check
+#' contain no missing or empty values. Campus names cannot be whitespace-only.
+#' The `new_la_code` column is excluded from this check
 #' as it can legitimately be blank for older Local authority records.
 #' Rows at Planning area level are excluded as they are not used in the table
 #' tool.
@@ -87,14 +88,20 @@ check_geog_level_completed <- function(
     ]
 
     level_rows <- data |>
-      dplyr::filter(.data$geographic_level == level)
+      dplyr::filter(.data$geographic_level == !!level)
 
     cols_with_na <- vapply(
       expected_cols,
       function(col) {
         col_sym <- rlang::sym(col)
+        # grepl translates to DuckDB in stingy mode, unlike trimws.
+        blank <- if (col == "campus_name") {
+          rlang::expr(grepl("^[[:space:]]*$", !!col_sym))
+        } else {
+          rlang::expr(!!col_sym == "")
+        }
         level_rows |>
-          dplyr::filter(is.na(!!col_sym) | !!col_sym == "") |>
+          dplyr::filter(is.na(!!col_sym) | !!blank) |>
           dplyr::count() |>
           dplyr::pull("n") >
           0

@@ -33,6 +33,11 @@ check_geog_other_code_dupes(example_data, verbose = TRUE)
 }
 \seealso{
 Other check_geog:
+\code{\link[=check_geog_campus_code]{check_geog_campus_code()}},
+\code{\link[=check_geog_campus_dupe_parent]{check_geog_campus_dupe_parent()}},
+\code{\link[=check_geog_campus_parent]{check_geog_campus_parent()}},
+\code{\link[=check_geog_campus_parent_rows]{check_geog_campus_parent_rows()}},
+\code{\link[=check_geog_campus_parent_type]{check_geog_campus_parent_type()}},
 \code{\link[=check_geog_country_combos]{check_geog_country_combos()}},
 \code{\link[=check_geog_eda_combos]{check_geog_eda_combos()}},
 \code{\link[=check_geog_ignored_rows]{check_geog_ignored_rows()}},

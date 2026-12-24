@@ -39,11 +39,13 @@ Nevermind, read on anyway...
 }
 \details{
 Checks for duplicate rows across observational unit and filter columns.
-School, Provider, Institution, and Planning area rows are handled specially:
-when data contains exclusively School or Provider rows, only Institution and
-Planning area rows are excluded before checking. In all other cases, School,
-Provider, Institution, and Planning area rows are all excluded from the
-duplicate check.
+School, Provider, Institution, Campus, and Planning area rows are handled
+specially: when data contains exclusively School or Provider rows, only
+Institution and Planning area rows are excluded before checking. Campus rows
+sit alongside their parent's rows, so files with only School, Provider or
+Institution rows and their Campus rows are also checked. In all other cases,
+School, Provider, Institution, Campus, and Planning area rows are all
+excluded from the duplicate check.
 
 This check is intended to catch cases where there are multiple observation
 values for any option that users would be able to select in the table on

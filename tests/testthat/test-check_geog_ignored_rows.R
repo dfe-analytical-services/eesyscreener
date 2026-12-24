@@ -93,3 +93,37 @@ test_that("fails when only School and Provider rows are present", {
   expect_equal(result$result, "FAIL")
   expect_match(result$message, "mixed")
 })
+
+test_that("passes quietly for School and Campus only data", {
+  data <- data.frame(geographic_level = c("School", "Campus", "Campus"))
+  result <- check_geog_ignored_rows(data)
+  expect_equal(result$result, "PASS")
+  expect_match(result$message, "No rows in the file will be ignored")
+})
+
+test_that("passes quietly for Provider and Campus only data", {
+  data <- data.frame(geographic_level = c("Provider", "Campus"))
+  expect_match(
+    check_geog_ignored_rows(data)$message,
+    "No rows in the file will be ignored"
+  )
+})
+
+test_that("counts Campus rows as ignored alongside other levels", {
+  data <- data.frame(geographic_level = c("National", "School", "Campus"))
+  result <- check_geog_ignored_rows(data)
+  expect_equal(result$result, "PASS")
+  expect_match(result$message, "^2 rows will be ignored")
+})
+
+test_that("fails when School, Provider and Campus are mixed", {
+  data <- data.frame(geographic_level = c("School", "Provider", "Campus"))
+  expect_equal(check_geog_ignored_rows(data)$result, "FAIL")
+})
+
+test_that("passes quietly for Institution and Campus only data", {
+  data <- data.frame(geographic_level = c("Institution", "Campus"))
+  result <- check_geog_ignored_rows(data)
+  expect_equal(result$result, "PASS")
+  expect_match(result$message, "No rows in the file will be ignored")
+})

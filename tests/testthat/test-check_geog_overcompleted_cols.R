@@ -198,3 +198,33 @@ test_that("compatible_levels covers all non-National geography_df levels", {
     )
   }
 })
+
+test_that("passes when Campus rows carry their parent School columns", {
+  data <- example_data[1:2, ] |>
+    dplyr::mutate(
+      geographic_level = c("School", "Campus"),
+      region_code = "E12000007",
+      region_name = "London",
+      school_urn = "100000",
+      school_name = "Test School",
+      campus_code = c(NA, "C1"),
+      campus_name = c(NA, "North campus")
+    )
+  result <- check_geog_overcompleted_cols(data, example_meta)
+  expect_equal(result$result, "PASS")
+})
+
+test_that("fails when campus columns are completed on School rows", {
+  data <- example_data[1:2, ] |>
+    dplyr::mutate(
+      geographic_level = c("School", "Campus"),
+      school_urn = "100000",
+      school_name = "Test School",
+      campus_code = "C1",
+      campus_name = "North campus"
+    )
+  result <- check_geog_overcompleted_cols(data, example_meta)
+  expect_equal(result$result, "FAIL")
+  expect_match(result$message, "campus_code")
+  expect_match(result$message, "campus_name")
+})

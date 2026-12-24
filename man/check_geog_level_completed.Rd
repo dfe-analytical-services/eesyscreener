@@ -21,7 +21,8 @@ a single row data frame
 \description{
 For each geographic level present in the data, checks that the associated
 columns (code field, name field, and secondary code field where applicable)
-contain no NA values. The \code{new_la_code} column is excluded from this check
+contain no missing or empty values. Campus names cannot be whitespace-only.
+The \code{new_la_code} column is excluded from this check
 as it can legitimately be blank for older Local authority records.
 Rows at Planning area level are excluded as they are not used in the table
 tool.
@@ -45,6 +46,11 @@ check_geog_level_completed(example_data, verbose = TRUE)
 }
 \seealso{
 Other check_geog:
+\code{\link[=check_geog_campus_code]{check_geog_campus_code()}},
+\code{\link[=check_geog_campus_dupe_parent]{check_geog_campus_dupe_parent()}},
+\code{\link[=check_geog_campus_parent]{check_geog_campus_parent()}},
+\code{\link[=check_geog_campus_parent_rows]{check_geog_campus_parent_rows()}},
+\code{\link[=check_geog_campus_parent_type]{check_geog_campus_parent_type()}},
 \code{\link[=check_geog_country_combos]{check_geog_country_combos()}},
 \code{\link[=check_geog_eda_combos]{check_geog_eda_combos()}},
 \code{\link[=check_geog_ignored_rows]{check_geog_ignored_rows()}},

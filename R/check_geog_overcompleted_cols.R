@@ -15,9 +15,11 @@
 #' `geographic_level` values are allowed to have each geography's columns
 #' populated. For most geographies this means: the level itself, plus any
 #' lower-level geographies that are geographically nested within it (e.g.
-#' School, Ward). RSC regions, MATs, and Sponsors are treated differently —
-#' they do not map onto the standard regional hierarchy, so Regional columns
-#' are not expected to be populated for those rows.
+#' School, Ward). A Campus row is also expected to carry its parent School,
+#' Provider or Institution columns. RSC regions, MATs, and Sponsors are
+#' treated differently — they do not map onto the standard regional
+#' hierarchy, so Regional columns are not expected to be populated for those
+#' rows.
 #'
 #' Two exceptions apply:
 #' \itemize{
@@ -47,7 +49,8 @@ check_geog_overcompleted_cols <- function(
   start_time <- Sys.time()
   test_name <- get_check_name()
 
-  low_levels <- c("School", "Provider", "Institution")
+  parent_levels <- get_campus_parent_levels()$geographic_level
+  low_levels <- c(parent_levels, "Campus")
 
   # For each geography, list every geographic_level that may legitimately have
   # its columns populated. A level is compatible with its own rows and with
@@ -112,10 +115,11 @@ check_geog_overcompleted_cols <- function(
     "Sponsor" = c("Sponsor", low_levels),
     "Planning area" = c("Planning area", low_levels),
     "Police force area" = c("Police force area", low_levels),
-    "School" = "School",
-    "Provider" = "Provider",
-    "Institution" = "Institution"
+    "Campus" = "Campus"
   )
+  for (parent in parent_levels) {
+    compatible_levels[[parent]] <- c(parent, "Campus")
+  }
 
   data_cols <- dplyr::tbl_vars(data)
 
